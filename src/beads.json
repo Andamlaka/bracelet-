@@ -1,0 +1,168 @@
+{
+  "beads": [
+    {
+      "id": 0,
+      "name": "Crystal",
+      "url": "https://cdn.shopify.com/3d/models/e65ebfe1197add6a/RoCr.glb",
+      "img": "https://cdn.shopify.com/s/files/1/0614/6028/3479/files/RoCr.png?v=1750328174",
+      "price": 50,
+      "color": "White & Silver",
+      "energy": "Protection & Shielding",
+      "sizes": [
+        {
+          "size": 6,
+          "price": 10
+        },
+        {
+          "size": 8,
+          "price": 20
+        },
+        {
+          "size": 10,
+          "price": 30
+        }
+      ],
+      "description": "Rock Crystal is a powerful stone that can help you to amplify your energy and intentions. It is a master healer that can help you to focus your energy and intentions on what you want to manifest in your life. It can also help you to clear negative energy and bring in positive energy. Rock Crystal is a great stone to use when you are feeling overwhelmed or stressed, as it can help you to calm your mind and focus on what is important. It is also a great stone to use when you are feeling stuck or blocked, as it can help you to break through any obstacles that are holding you back."
+    },
+    {
+      "id": 1,
+      "name": "Kyanite",
+      "price": 10,
+      "url": "https://cdn.shopify.com/3d/models/f17ffd617fd7eba4/Ky.glb",
+      "img": "https://cdn.shopify.com/s/files/1/0614/6028/3479/files/Ky.png?v=1750328174",
+      "color": "Blue",
+      "energy": "Wealth & Career",
+      "sizes": [
+        {
+          "size": 6,
+          "price": 10
+        },
+        {
+          "size": 8,
+          "price": 20
+        },
+        {
+          "size": 10,
+          "price": 30
+        },
+        {
+          "size": 12,
+          "price": 40
+        },
+        {
+          "size": 14,
+          "price": 50
+        },
+        {
+          "size": 16,
+          "price": 60
+        },
+        {
+          "size": 18,
+          "price": 70
+        },
+        {
+          "size": 20,
+          "price": 80
+        }
+      ],
+      "description": " Kyanite is a powerful stone that can help you to connect with your inner wisdom and intuition. It is a great stone to use when you are feeling stuck or blocked, as it can help you to break through any obstacles that are holding you back. Kyanite is also a great stone to use when you are feeling overwhelmed or stressed, as it can help you to calm your mind and focus on what is important. It is a great stone to use when you are feeling lost or confused, as it can help you to find your way and make decisions that are in alignment with your highest good."
+    },
+    {
+      "id": 2,
+      "name": "Malachite",
+      "url": "https://cdn.shopify.com/3d/models/e3774074bee0cf0d/Ma.glb",
+      "price": 20,
+      "color": "Green",
+      "energy": "Love & Relationships",
+      "img": "https://cdn.shopify.com/s/files/1/0614/6028/3479/files/Ma.png?v=1750328173",
+      "sizes": [
+        {
+          "size": 6,
+          "price": 10
+        },
+        {
+          "size": 8,
+          "price": 20
+        },
+        {
+          "size": 10,
+          "price": 30
+        }
+      ],
+      "description": "Malachite is a powerful stone that can help you to connect with your heart and open yourself up to love. It is a great stone to use when you are feeling stuck or blocked, as it can help you to break through any obstacles that are holding you back. Malachite is also a great stone to use when you are feeling overwhelmed or stressed, as it can help you to calm your mind and focus on what is important. It is a great stone to use when you are feeling lost or confused, as it can help you to find your way and make decisions that are in alignment with your highest good."
+    },
+    {
+      "id": 3,
+      "name": "Hawks",
+      "url": "https://cdn.shopify.com/3d/models/57fdd763e70331ba/HaEy.glb",
+      "price": 30,
+      "color": "Black",
+      "energy": "Health & Vitality",
+      "img": "https://cdn.shopify.com/s/files/1/0614/6028/3479/files/HaEy.png?v=1750328173",
+      "sizes": [
+        {
+          "size": 6,
+          "price": 10
+        },
+        {
+          "size": 8,
+          "price": 20
+        },
+        {
+          "size": 10,
+          "price": 30
+        }
+      ],
+      "description": "Hawks Eye is a powerful stone that can help you to connect with your inner strength and courage. It is a great stone to use when you are feeling stuck or blocked, as it can help you to break through any obstacles that are holding you back. Hawks Eye is also a great stone to use when you are feeling overwhelmed or stressed, as it can help you to calm your mind and focus on what is important. It is a great stone to use when you are feeling lost or confused, as it can help you to find your way and make decisions that are in alignment with your highest good."
+    },
+    {
+      "id": 4,
+      "name": "Obsidian",
+      "url": "https://cdn.shopify.com/3d/models/023e6a6303586ca2/Ob.glb",
+      "img": "https://cdn.shopify.com/s/files/1/0614/6028/3479/files/Ob.png?v=1750328173",
+      "price": 40,
+      "color": "Black",
+      "energy": "Calm & Relaxation",
+      "sizes": [
+        {
+          "size": 6,
+          "price": 10
+        },
+        {
+          "size": 8,
+          "price": 20
+        },
+        {
+          "size": 10,
+          "price": 30
+        }
+      ],
+      "description": "Obsidian is a powerful stone that can help you to connect with your inner strength and courage. It is a great stone to use when you are feeling stuck or blocked, as it can help you to break through any obstacles that are holding you back. Obsidian is also a great stone to use when you are feeling overwhelmed or stressed, as it can help you to calm your mind and focus on what is important. It is a great stone to use when you are feeling lost or confused, as it can help you to find your way and make decisions that are in alignment with your highest good."
+    },
+    {
+      "id": 5,
+      "name": "Agate",
+      "url": "https://cdn.shopify.com/3d/models/5e983d054a6180fd/ReAg.glb",
+      "img": "https://cdn.shopify.com/s/files/1/0614/6028/3479/files/ReAg.png?v=1750328173",
+      "price": 50,
+      "color": "Red & Pink",
+      "energy": "Intuition & Spirituality",
+      "sizes": [
+        {
+          "size": 6,
+          "price": 10
+        },
+        {
+          "size": 8,
+          "price": 20
+        },
+        {
+          "size": 10,
+          "price": 30
+        }
+      ],
+      "description": "Southern Red Agate is a powerful stone that can help you to connect with your intuition and spirituality. It is a great stone to use when you are feeling stuck or blocked, as it can help you to break through any obstacles that are holding you back. Southern Red Agate is also a great stone to use when you are feeling overwhelmed or stressed, as it can help you to calm your mind and focus on what is important. It is a great stone to use when you are feeling lost or confused, as it can help you to find your way and make decisions that are in alignment with your highest good."
+    }
+  ]
+}
